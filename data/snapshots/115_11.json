@@ -4,7 +4,7 @@
     "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html"
   ],
   "period": "115_11",
-  "checked_at": "2026-12-05T04:15:43.6853519",
+  "checked_at": "2026-12-06T03:50:23.4809570",
   "companies": [
     {
       "market": "上市",
@@ -331,6 +331,23 @@
     },
     {
       "market": "上市",
+      "company_id": "2258",
+      "company_name": "鴻華先進-創",
+      "traditional_industry": "汽車工業",
+      "monthly_revenue": 1376014.0,
+      "prior_month": 1645026.0,
+      "prior_year_month": 267457.0,
+      "mom_pct": -16.35,
+      "yoy_pct": 414.48,
+      "ytd_revenue": 7906796.0,
+      "ytd_prior_year": 3954421.0,
+      "ytd_yoy_pct": 99.94,
+      "note": "乘用車及電動巴士較去年同期上升，乘用車及電動巴士陸續交車。",
+      "classification_group": 1,
+      "industry_category": "傳統產業：汽車工業"
+    },
+    {
+      "market": "上市",
       "company_id": "2303",
       "company_name": "聯電",
       "traditional_industry": "半導體業",
@@ -362,6 +379,23 @@
       "note": "-",
       "classification_group": 0,
       "industry_category": "AI供應鏈：PCB"
+    },
+    {
+      "market": "上市",
+      "company_id": "2317",
+      "company_name": "鴻海",
+      "traditional_industry": "其他電子業",
+      "monthly_revenue": 1260797140.0,
+      "prior_month": 1305319612.0,
+      "prior_year_month": 844275843.0,
+      "mom_pct": -3.41,
+      "yoy_pct": 49.33,
+      "ytd_revenue": 10235889261.0,
+      "ytd_prior_year": 7236949256.0,
+      "ytd_yoy_pct": 41.43,
+      "note": "-",
+      "classification_group": 1,
+      "industry_category": "傳統產業：其他電子業"
     },
     {
       "market": "上市",
@@ -447,6 +481,23 @@
       "note": "-",
       "classification_group": 1,
       "industry_category": "傳統產業：電腦及週邊設備業"
+    },
+    {
+      "market": "上市",
+      "company_id": "2354",
+      "company_name": "鴻準",
+      "traditional_industry": "其他電子業",
+      "monthly_revenue": 12070498.0,
+      "prior_month": 12036897.0,
+      "prior_year_month": 13830042.0,
+      "mom_pct": 0.27,
+      "yoy_pct": -12.72,
+      "ytd_revenue": 137434391.0,
+      "ytd_prior_year": 142321541.0,
+      "ytd_yoy_pct": -3.43,
+      "note": "-",
+      "classification_group": 1,
+      "industry_category": "傳統產業：其他電子業"
     },
     {
       "market": "上市",
@@ -549,6 +600,23 @@
       "note": "-",
       "classification_group": 1,
       "industry_category": "傳統產業：電子零組件業"
+    },
+    {
+      "market": "上市",
+      "company_id": "2417",
+      "company_name": "圓剛",
+      "traditional_industry": "電腦及週邊設備業",
+      "monthly_revenue": 341843.0,
+      "prior_month": 284262.0,
+      "prior_year_month": 268945.0,
+      "mom_pct": 20.25,
+      "yoy_pct": 27.10,
+      "ytd_revenue": 3338502.0,
+      "ytd_prior_year": 3001019.0,
+      "ytd_yoy_pct": 11.24,
+      "note": "-",
+      "classification_group": 1,
+      "industry_category": "傳統產業：電腦及週邊設備業"
     },
     {
       "market": "上市",
@@ -787,6 +855,23 @@
       "note": "本期營收較前期成長係因產品市場供需因素所致",
       "classification_group": 1,
       "industry_category": "傳統產業：半導體業"
+    },
+    {
+      "market": "上市",
+      "company_id": "3008",
+      "company_name": "大立光",
+      "traditional_industry": "光電業",
+      "monthly_revenue": 4978890.0,
+      "prior_month": 5845633.0,
+      "prior_year_month": 5312733.0,
+      "mom_pct": -14.82,
+      "yoy_pct": -6.28,
+      "ytd_revenue": 55706742.0,
+      "ytd_prior_year": 55530830.0,
+      "ytd_yoy_pct": 0.31,
+      "note": "-",
+      "classification_group": 1,
+      "industry_category": "傳統產業：光電業"
     },
     {
       "market": "上市",
@@ -1110,6 +1195,23 @@
       "note": "-",
       "classification_group": 1,
       "industry_category": "傳統產業：光電業"
+    },
+    {
+      "market": "上市",
+      "company_id": "3669",
+      "company_name": "圓展",
+      "traditional_industry": "通信網路業",
+      "monthly_revenue": 221504.0,
+      "prior_month": 202049.0,
+      "prior_year_month": 189274.0,
+      "mom_pct": 9.62,
+      "yoy_pct": 17.02,
+      "ytd_revenue": 2432893.0,
+      "ytd_prior_year": 2232755.0,
+      "ytd_yoy_pct": 8.96,
+      "note": "-",
+      "classification_group": 1,
+      "industry_category": "傳統產業：通信網路業"
     },
     {
       "market": "上市",
@@ -1538,6 +1640,23 @@
     },
     {
       "market": "上市",
+      "company_id": "6446",
+      "company_name": "藥華藥",
+      "traditional_industry": "生技醫療業",
+      "monthly_revenue": 3137321.0,
+      "prior_month": 2836628.0,
+      "prior_year_month": 1553400.0,
+      "mom_pct": 10.60,
+      "yoy_pct": 101.96,
+      "ytd_revenue": 25710622.0,
+      "ytd_prior_year": 13711087.0,
+      "ytd_yoy_pct": 87.51,
+      "note": "本年累計營收較去年成長，主要來自認列美國子公司PharmaEssentia USA Corp. 之營收。",
+      "classification_group": 1,
+      "industry_category": "傳統產業：生技醫療業"
+    },
+    {
+      "market": "上市",
       "company_id": "6491",
       "company_name": "晶碩",
       "traditional_industry": "生技醫療業",
@@ -1552,6 +1671,23 @@
       "note": "-",
       "classification_group": 1,
       "industry_category": "傳統產業：生技醫療業"
+    },
+    {
+      "market": "上市",
+      "company_id": "6531",
+      "company_name": "愛普*",
+      "traditional_industry": "半導體業",
+      "monthly_revenue": 1153633.0,
+      "prior_month": 1298850.0,
+      "prior_year_month": 542079.0,
+      "mom_pct": -11.18,
+      "yoy_pct": 112.81,
+      "ytd_revenue": 10240698.0,
+      "ytd_prior_year": 4830623.0,
+      "ytd_yoy_pct": 111.99,
+      "note": "因市場需求相對增加所致",
+      "classification_group": 1,
+      "industry_category": "傳統產業：半導體業"
     },
     {
       "market": "上市",
@@ -1844,6 +1980,23 @@
     },
     {
       "market": "上市",
+      "company_id": "8114",
+      "company_name": "振樺電",
+      "traditional_industry": "電腦及週邊設備業",
+      "monthly_revenue": 1652146.0,
+      "prior_month": 1321361.0,
+      "prior_year_month": 866312.0,
+      "mom_pct": 25.03,
+      "yoy_pct": 90.71,
+      "ytd_revenue": 16645799.0,
+      "ytd_prior_year": 17075083.0,
+      "ytd_yoy_pct": -2.51,
+      "note": "本月營收成長90.71%主係EmbeddedFoundry需求強勁同時O2O Solutions亦穩健成長所致。",
+      "classification_group": 1,
+      "industry_category": "傳統產業：電腦及週邊設備業"
+    },
+    {
+      "market": "上市",
       "company_id": "8163",
       "company_name": "達方",
       "traditional_industry": "電腦及週邊設備業",
@@ -1946,6 +2099,23 @@
     },
     {
       "market": "上櫃",
+      "company_id": "1599",
+      "company_name": "宏佳騰",
+      "traditional_industry": "電機機械",
+      "monthly_revenue": 185981.0,
+      "prior_month": 159046.0,
+      "prior_year_month": 97334.0,
+      "mom_pct": 16.93,
+      "yoy_pct": 91.07,
+      "ytd_revenue": 2209117.0,
+      "ytd_prior_year": 1741333.0,
+      "ytd_yoy_pct": 26.86,
+      "note": "營收相較去年同期大幅增加，為市場需求暢旺客戶於假期前增加拉貨所致",
+      "classification_group": 1,
+      "industry_category": "傳統產業：電機機械"
+    },
+    {
+      "market": "上櫃",
       "company_id": "2070",
       "company_name": "精湛",
       "traditional_industry": "電機機械",
@@ -2031,6 +2201,23 @@
     },
     {
       "market": "上櫃",
+      "company_id": "3211",
+      "company_name": "順達",
+      "traditional_industry": "電腦及週邊設備業",
+      "monthly_revenue": 1205382.0,
+      "prior_month": 828332.0,
+      "prior_year_month": 1485935.0,
+      "mom_pct": 45.51,
+      "yoy_pct": -18.88,
+      "ytd_revenue": 12551157.0,
+      "ytd_prior_year": 11724740.0,
+      "ytd_yoy_pct": 7.04,
+      "note": "-",
+      "classification_group": 1,
+      "industry_category": "傳統產業：電腦及週邊設備業"
+    },
+    {
+      "market": "上櫃",
       "company_id": "3213",
       "company_name": "茂訊",
       "traditional_industry": "電腦及週邊設備業",
@@ -2113,6 +2300,23 @@
       "note": "成長動能來自 AI 伺服器液冷散熱系統市佔率持續攀升",
       "classification_group": 0,
       "industry_category": "AI供應鏈：散熱"
+    },
+    {
+      "market": "上櫃",
+      "company_id": "3491",
+      "company_name": "昇達科",
+      "traditional_industry": "通信網路業",
+      "monthly_revenue": 347436.0,
+      "prior_month": 274645.0,
+      "prior_year_month": 285198.0,
+      "mom_pct": 26.50,
+      "yoy_pct": 21.82,
+      "ytd_revenue": 3387166.0,
+      "ytd_prior_year": 2131662.0,
+      "ytd_yoy_pct": 58.89,
+      "note": "由於低軌衛星產業需求增長，營收較去年同期大幅提升。",
+      "classification_group": 1,
+      "industry_category": "傳統產業：通信網路業"
     },
     {
       "market": "上櫃",
@@ -3221,6 +3425,23 @@
     },
     {
       "market": "上櫃",
+      "company_id": "6821",
+      "company_name": "聯寶",
+      "traditional_industry": "電子零組件業",
+      "monthly_revenue": 37662.0,
+      "prior_month": 32980.0,
+      "prior_year_month": 38216.0,
+      "mom_pct": 14.19,
+      "yoy_pct": -1.44,
+      "ytd_revenue": 481550.0,
+      "ytd_prior_year": 538451.0,
+      "ytd_yoy_pct": -10.56,
+      "note": "-",
+      "classification_group": 1,
+      "industry_category": "傳統產業：電子零組件業"
+    },
+    {
+      "market": "上櫃",
       "company_id": "6841",
       "company_name": "長佳智能",
       "traditional_industry": "生技醫療業",
@@ -3286,6 +3507,23 @@
       "note": "-",
       "classification_group": 1,
       "industry_category": "傳統產業：數位雲端"
+    },
+    {
+      "market": "上櫃",
+      "company_id": "7753",
+      "company_name": "星亞",
+      "traditional_industry": "光電業",
+      "monthly_revenue": 67311.0,
+      "prior_month": 70760.0,
+      "prior_year_month": 67199.0,
+      "mom_pct": -4.87,
+      "yoy_pct": 0.16,
+      "ytd_revenue": 754888.0,
+      "ytd_prior_year": 799412.0,
+      "ytd_yoy_pct": -5.56,
+      "note": "-",
+      "classification_group": 1,
+      "industry_category": "傳統產業：光電業"
     },
     {
       "market": "上櫃",
@@ -3456,6 +3694,23 @@
       "note": "本月有較多合約結案驗收。",
       "classification_group": 1,
       "industry_category": "傳統產業：生技醫療業"
+    },
+    {
+      "market": "上櫃",
+      "company_id": "8431",
+      "company_name": "匯鑽科",
+      "traditional_industry": "其他電子業",
+      "monthly_revenue": 80977.0,
+      "prior_month": 76880.0,
+      "prior_year_month": 89621.0,
+      "mom_pct": 5.32,
+      "yoy_pct": -9.64,
+      "ytd_revenue": 859999.0,
+      "ytd_prior_year": 953264.0,
+      "ytd_yoy_pct": -9.78,
+      "note": "-",
+      "classification_group": 1,
+      "industry_category": "傳統產業：其他電子業"
     },
     {
       "market": "上櫃",

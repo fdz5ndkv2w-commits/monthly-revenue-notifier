@@ -4,7 +4,7 @@
     "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html"
   ],
   "period": "115_11",
-  "checked_at": "2026-12-06T03:50:23.4809570",
+  "checked_at": "2026-12-07T03:49:27.2585212",
   "companies": [
     {
       "market": "上市",
@@ -311,6 +311,23 @@
       "note": "-",
       "classification_group": 1,
       "industry_category": "傳統產業：橡膠工業"
+    },
+    {
+      "market": "上市",
+      "company_id": "2231",
+      "company_name": "為升",
+      "traditional_industry": "汽車工業",
+      "monthly_revenue": 242264.0,
+      "prior_month": 227371.0,
+      "prior_year_month": 292278.0,
+      "mom_pct": 6.55,
+      "yoy_pct": -17.11,
+      "ytd_revenue": 2703185.0,
+      "ytd_prior_year": 3216430.0,
+      "ytd_yoy_pct": -15.95,
+      "note": "-",
+      "classification_group": 1,
+      "industry_category": "傳統產業：汽車工業"
     },
     {
       "market": "上市",
@@ -872,6 +889,23 @@
       "note": "-",
       "classification_group": 1,
       "industry_category": "傳統產業：光電業"
+    },
+    {
+      "market": "上市",
+      "company_id": "3015",
+      "company_name": "全漢",
+      "traditional_industry": "電子零組件業",
+      "monthly_revenue": 1016685.0,
+      "prior_month": 1016372.0,
+      "prior_year_month": 944976.0,
+      "mom_pct": 0.03,
+      "yoy_pct": 7.58,
+      "ytd_revenue": 11566027.0,
+      "ytd_prior_year": 12138102.0,
+      "ytd_yoy_pct": -4.71,
+      "note": "-",
+      "classification_group": 1,
+      "industry_category": "傳統產業：電子零組件業"
     },
     {
       "market": "上市",
@@ -1657,6 +1691,23 @@
     },
     {
       "market": "上市",
+      "company_id": "6449",
+      "company_name": "鈺邦",
+      "traditional_industry": "電子零組件業",
+      "monthly_revenue": 374278.0,
+      "prior_month": 435065.0,
+      "prior_year_month": 410995.0,
+      "mom_pct": -13.97,
+      "yoy_pct": -8.93,
+      "ytd_revenue": 4784874.0,
+      "ytd_prior_year": 4023316.0,
+      "ytd_yoy_pct": 18.92,
+      "note": "-",
+      "classification_group": 1,
+      "industry_category": "傳統產業：電子零組件業"
+    },
+    {
+      "market": "上市",
       "company_id": "6491",
       "company_name": "晶碩",
       "traditional_industry": "生技醫療業",
@@ -1722,6 +1773,23 @@
       "note": "-",
       "classification_group": 1,
       "industry_category": "傳統產業：半導體業"
+    },
+    {
+      "market": "上市",
+      "company_id": "6579",
+      "company_name": "研揚",
+      "traditional_industry": "電腦及週邊設備業",
+      "monthly_revenue": 1033551.0,
+      "prior_month": 987407.0,
+      "prior_year_month": 690706.0,
+      "mom_pct": 4.67,
+      "yoy_pct": 49.63,
+      "ytd_revenue": 10121777.0,
+      "ytd_prior_year": 7755606.0,
+      "ytd_yoy_pct": 30.50,
+      "note": "自115年5月起新增合併子公司AAEON Technology 株式会社。",
+      "classification_group": 1,
+      "industry_category": "傳統產業：電腦及週邊設備業"
     },
     {
       "market": "上市",
@@ -2283,6 +2351,23 @@
       "note": "-",
       "classification_group": 1,
       "industry_category": "傳統產業：電子零組件業"
+    },
+    {
+      "market": "上櫃",
+      "company_id": "3323",
+      "company_name": "加百裕",
+      "traditional_industry": "電腦及週邊設備業",
+      "monthly_revenue": 229730.0,
+      "prior_month": 242126.0,
+      "prior_year_month": 387525.0,
+      "mom_pct": -5.11,
+      "yoy_pct": -40.71,
+      "ytd_revenue": 3547126.0,
+      "ytd_prior_year": 4601176.0,
+      "ytd_yoy_pct": -22.90,
+      "note": "-",
+      "classification_group": 1,
+      "industry_category": "傳統產業：電腦及週邊設備業"
     },
     {
       "market": "上櫃",

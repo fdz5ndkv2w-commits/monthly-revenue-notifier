@@ -4,7 +4,7 @@
     "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html"
   ],
   "period": "115_11",
-  "checked_at": "2026-12-11T13:12:46.8894091",
+  "checked_at": "2026-12-12T13:00:45.0114968",
   "companies": [
     {
       "market": "上市",
@@ -7839,6 +7839,23 @@
       "ytd_revenue": 74205855.0,
       "ytd_prior_year": 60751280.0,
       "ytd_yoy_pct": 22.14,
+      "note": "-",
+      "classification_group": 1,
+      "industry_category": "傳統產業：金融保險業（其中金控公司係控股公司，其申報之「營業收入」係認列所有子公司損益之合計數）"
+    },
+    {
+      "market": "上市",
+      "company_id": "2886",
+      "company_name": "兆豐金",
+      "traditional_industry": "金融保險業（其中金控公司係控股公司，其申報之「營業收入」係認列所有子公司損益之合計數）",
+      "monthly_revenue": 4957223.0,
+      "prior_month": 6147224.0,
+      "prior_year_month": 5755567.0,
+      "mom_pct": -19.35,
+      "yoy_pct": -13.87,
+      "ytd_revenue": 82180980.0,
+      "ytd_prior_year": 73531093.0,
+      "ytd_yoy_pct": 11.76,
       "note": "-",
       "classification_group": 1,
       "industry_category": "傳統產業：金融保險業（其中金控公司係控股公司，其申報之「營業收入」係認列所有子公司損益之合計數）"

@@ -4,7 +4,7 @@
     "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html"
   ],
   "period": "115_11",
-  "checked_at": "2026-12-17T04:44:16.7160567",
+  "checked_at": "2026-12-18T01:36:28.4515595",
   "companies": [
     {
       "market": "上市",
@@ -15631,6 +15631,23 @@
     },
     {
       "market": "上市",
+      "company_id": "8058",
+      "company_name": "耐特",
+      "traditional_industry": "其他電子業",
+      "monthly_revenue": 312738.0,
+      "prior_month": 251653.0,
+      "prior_year_month": 220349.0,
+      "mom_pct": 24.27,
+      "yoy_pct": 41.92,
+      "ytd_revenue": 2701420.0,
+      "ytd_prior_year": 2239249.0,
+      "ytd_yoy_pct": 20.63,
+      "note": "-",
+      "classification_group": 1,
+      "industry_category": "傳統產業：其他電子業"
+    },
+    {
+      "market": "上市",
       "company_id": "8070",
       "company_name": "長華*",
       "traditional_industry": "電子通路業",
@@ -22188,6 +22205,23 @@
       "ytd_prior_year": 2568100.0,
       "ytd_yoy_pct": 1.18,
       "note": "依客戶訂單交期安排，本月出貨量較去年同期多所致。",
+      "classification_group": 1,
+      "industry_category": "傳統產業：電機機械"
+    },
+    {
+      "market": "上櫃",
+      "company_id": "4565",
+      "company_name": "宏偉",
+      "traditional_industry": "電機機械",
+      "monthly_revenue": 192285.0,
+      "prior_month": 251829.0,
+      "prior_year_month": 112064.0,
+      "mom_pct": -23.64,
+      "yoy_pct": 71.58,
+      "ytd_revenue": 1977570.0,
+      "ytd_prior_year": 1506729.0,
+      "ytd_yoy_pct": 31.24,
+      "note": "本月營收較去年同期增加，主係因新梯合約完工認列營收增加所致。",
       "classification_group": 1,
       "industry_category": "傳統產業：電機機械"
     },
@@ -29636,6 +29670,23 @@
       "note": "本月營收成長主要來自印尼市場冷氣產品銷售，持續為營收挹注動能。",
       "classification_group": 1,
       "industry_category": "傳統產業：居家生活"
+    },
+    {
+      "market": "上櫃",
+      "company_id": "7801",
+      "company_name": "華芸科技",
+      "traditional_industry": "資訊服務業",
+      "monthly_revenue": 31083.0,
+      "prior_month": 30891.0,
+      "prior_year_month": 46705.0,
+      "mom_pct": 0.62,
+      "yoy_pct": -33.44,
+      "ytd_revenue": 439189.0,
+      "ytd_prior_year": 531501.0,
+      "ytd_yoy_pct": -17.36,
+      "note": "-",
+      "classification_group": 1,
+      "industry_category": "傳統產業：資訊服務業"
     },
     {
       "market": "上櫃",

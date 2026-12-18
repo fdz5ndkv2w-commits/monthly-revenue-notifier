@@ -4,7 +4,7 @@
     "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html"
   ],
   "period": "115_11",
-  "checked_at": "2026-12-18T01:36:28.4515595",
+  "checked_at": "2026-12-19T01:20:20.1416495",
   "companies": [
     {
       "market": "上市",
@@ -15461,6 +15461,23 @@
     },
     {
       "market": "上市",
+      "company_id": "7843",
+      "company_name": "英柏得",
+      "traditional_industry": "半導體業",
+      "monthly_revenue": 47027.0,
+      "prior_month": 45064.0,
+      "prior_year_month": 30951.0,
+      "mom_pct": 4.35,
+      "yoy_pct": 51.94,
+      "ytd_revenue": 933341.0,
+      "ytd_prior_year": 298903.0,
+      "ytd_yoy_pct": 212.25,
+      "note": "受惠於市場結構性缺貨影響，帶動需求增加。",
+      "classification_group": 1,
+      "industry_category": "傳統產業：半導體業"
+    },
+    {
+      "market": "上市",
       "company_id": "7855",
       "company_name": "和運租車",
       "traditional_industry": "其他",
@@ -15478,6 +15495,23 @@
     },
     {
       "market": "上市",
+      "company_id": "7861",
+      "company_name": "貝爾威勒",
+      "traditional_industry": "電子零組件業",
+      "monthly_revenue": 788199.0,
+      "prior_month": 752066.0,
+      "prior_year_month": 615851.0,
+      "mom_pct": 4.80,
+      "yoy_pct": 27.98,
+      "ytd_revenue": 9138436.0,
+      "ytd_prior_year": 4357043.0,
+      "ytd_yoy_pct": 109.73,
+      "note": "主係客戶需求增加，較去年同期成長。",
+      "classification_group": 1,
+      "industry_category": "傳統產業：電子零組件業"
+    },
+    {
+      "market": "上市",
       "company_id": "7867",
       "company_name": "特力屋",
       "traditional_industry": "居家生活",
@@ -15492,6 +15526,23 @@
       "note": "-",
       "classification_group": 1,
       "industry_category": "傳統產業：居家生活"
+    },
+    {
+      "market": "上市",
+      "company_id": "7901",
+      "company_name": "大大寬頻",
+      "traditional_industry": "通信網路業",
+      "monthly_revenue": 79879.0,
+      "prior_month": 80050.0,
+      "prior_year_month": 76389.0,
+      "mom_pct": -0.21,
+      "yoy_pct": 4.56,
+      "ytd_revenue": 862230.0,
+      "ytd_prior_year": 833064.0,
+      "ytd_yoy_pct": 3.50,
+      "note": "-",
+      "classification_group": 1,
+      "industry_category": "傳統產業：通信網路業"
     },
     {
       "market": "上市",
@@ -29925,6 +29976,23 @@
       "note": "-",
       "classification_group": 1,
       "industry_category": "傳統產業：電機機械"
+    },
+    {
+      "market": "上櫃",
+      "company_id": "7872",
+      "company_name": "登豐",
+      "traditional_industry": "半導體業",
+      "monthly_revenue": 51567.0,
+      "prior_month": 41326.0,
+      "prior_year_month": 74144.0,
+      "mom_pct": 24.78,
+      "yoy_pct": -30.45,
+      "ytd_revenue": 691839.0,
+      "ytd_prior_year": 831527.0,
+      "ytd_yoy_pct": -16.79,
+      "note": "-",
+      "classification_group": 1,
+      "industry_category": "傳統產業：半導體業"
     },
     {
       "market": "上櫃",

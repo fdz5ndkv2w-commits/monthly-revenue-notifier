@@ -4,7 +4,7 @@
     "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html"
   ],
   "period": "115_11",
-  "checked_at": "2026-12-19T01:20:20.1416495",
+  "checked_at": "2026-12-20T00:28:16.6052318",
   "companies": [
     {
       "market": "上市",
@@ -10549,7 +10549,7 @@
     {
       "market": "上市",
       "company_id": "3708",
-      "company_name": "上緯投控",
+      "company_name": "上緯控股",
       "traditional_industry": "綠能環保",
       "monthly_revenue": 176461.0,
       "prior_month": 170187.0,
